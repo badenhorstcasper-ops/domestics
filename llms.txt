@@ -1,0 +1,47 @@
+# DomestiCare
+
+> DomestiCare Tailor-made Contracts (https://domestics.inreco.co.za) sells once-off document templates for household employers of domestic workers in South Africa. The documents are templates based on South African labour law. They are not legal advice for a dispute.
+
+DomestiCare is by iNRECO and is a subsidiary of DomestiSure. It is separate from the DomestiSure subscription app.
+
+## Who it is for
+
+People who employ someone in a private home: cleaners, housekeepers, gardeners, nannies, au pairs, cooks and chefs, caregivers for the elderly or sick, and household drivers. Live-in or live-out, full-time or part-time.
+
+## What it sells
+
+Once-off. No DomestiCare subscription. The page says prices include all fees. Payments are processed by PayFast (card, Instant EFT and more).
+
+- Employment contract: R150. Made for the home: job, duties, hours, pay, leave, notice, live-in rules, signatures.
+- Duties checklist, added to the contract: +R30. All 47 household duties, with tick boxes.
+- Code of Conduct and Disciplinary Code, added to the contract: +R30. House rules, fair steps, offences and sanctions, warning periods, complaints, a signed acknowledgement and a blank warning form.
+- All three together: R199. The page says this saves R11.
+
+The employment contract is always included. The checklist and the code are optional add-ons chosen before payment. With one add-on the page total is R180 (R150 + R30). That total is the amount sent to PayFast for those two choices.
+
+## How buying and downloading works
+
+1. Answer the questions on the homepage. About 10 minutes. Answers stay on the phone or computer. Nothing is sent while you type.
+2. Pay once with PayFast. PayFast opens in a new tab. If card or Instant EFT is not possible, WhatsApp 084 402 7029 for eWallet or CashSend.
+3. When PayFast confirms the payment, download buttons appear on this page. The PDF is made on the device. Print it, sign it, and give the worker a copy.
+
+Only the buyer's name, email and order number go to PayFast. After payment, the payment server sends the document layout to the device, and the device puts the answers in and makes the PDF. The page says iNRECO never sees the worker's details.
+
+Order numbers start with DOM-. PayFast sends the buyer back to this site with that order reference. If the download does not appear, keep the page open, or open it again on the same device.
+
+## Please note
+
+The page says the templates follow South African labour law as at November 2026, including the Basic Conditions of Employment Act, Sectoral Determination 7 for domestic workers, the National Minimum Wage, COIDA and POPIA, and that if the law changes later, the law wins. They are made from the buyer's answers and are not legal advice for a specific dispute. The buyer must check the answers, explain the documents to the worker in a language they understand, and follow them.
+
+The page checks the minimum wage at R30.23 an hour from 1 March 2026, and says it will not continue if the wage is below that.
+
+## Contact
+
+- WhatsApp (messages only, no calls): 084 402 7029 — https://wa.me/27844027029
+- Email: info@inreco.co.za
+
+## Links
+
+- [DomestiCare homepage](https://domestics.inreco.co.za/): questions, prices, payment and download
+- [DomestiSure app](https://app.domestisure.inreco.co.za): a separate product. Payslips, UIF forms, leave records and warning letters. R79 a month, cancel any time.
+- [iNRECO workplace help](https://ccmaprep.inreco.co.za/)

@@ -1,0 +1,27 @@
+# DomestiCare — https://domestics.inreco.co.za
+# The public site is one page. Crawlers may read it.
+# PayFast returns buyers to /?ref=ORDER#paid or /?ref=ORDER#cancelled.
+# Those are the same page with an order reference. PDFs are made in the
+# browser after payment and are not separate URLs.
+
+User-agent: *
+Allow: /
+Disallow: /?ref=
+Disallow: /*?ref=
+
+User-agent: Googlebot
+Allow: /
+Disallow: /?ref=
+Disallow: /*?ref=
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /?ref=
+Disallow: /*?ref=
+
+User-agent: GPTBot
+Allow: /
+Disallow: /?ref=
+Disallow: /*?ref=
+
+Sitemap: https://domestics.inreco.co.za/sitemap.xml
